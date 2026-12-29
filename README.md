@@ -1,6 +1,8 @@
 # Your Keys Locked Themselves Inside — One-Sentence Excuse
 
-![rank](https://img.shields.io/badge/rank-top_10_paid_places-blue) ![reward](https://img.shields.io/badge/reward-%242%20%2F%2010%20paid%20places-green)
+[![make.fun · u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/airbuah87-ui/sambar29-keys-entry/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/airbuah87-ui/sambar29-keys-entry/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
 
 - **Arena:** Your Keys Locked Themselves Inside - One-Sentence Excuse
 - **Rank / paid places:** 10 paid places
