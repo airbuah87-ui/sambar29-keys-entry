@@ -33,6 +33,12 @@ function validateEntry(text: string): void {
     throw new Error("Entry must be a single line with no line breaks.");
   }
 
+  // No tabs or other control characters: the entry is plain printable text,
+  // so invisible characters must not sneak into entry.txt.
+  if (/[\t\u0000-\u001f\u007f]/.test(text)) {
+    throw new Error("Entry must not contain tab or control characters.");
+  }
+
   // Exactly one sentence: a single sentence-ending mark at the very end.
   // A semicolon in the middle is fine and does not end the sentence.
   const trimmed = text.trim();

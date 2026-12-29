@@ -19,7 +19,8 @@ node main.ts
 ```
 
 This validates the entry (1–200 characters, non-blank, exactly one sentence
-ending with a final period) and writes it, followed by a newline, to
+ending with a final period, and no tab or control characters) and writes it,
+followed by a newline, to
 `entry.txt` in `MAKEFUN_OUTPUT_DIR` when that environment variable is set,
 or in `/output` otherwise.
 
